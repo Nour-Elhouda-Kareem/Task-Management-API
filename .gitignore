@@ -1,4 +1,14 @@
+# Database
 tasks.db
+*.db
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Virtual environments
 venv/
+.venv/
+
+# Environment variables
+.env
